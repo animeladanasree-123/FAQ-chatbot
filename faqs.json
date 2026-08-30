@@ -1,0 +1,426 @@
+[
+    {
+        "question": "What is an FAQ chatbot?",
+        "answer": "An FAQ chatbot is an AI-based application that automatically answers frequently asked questions."
+    },
+    {
+        "question": "How does an FAQ chatbot work?",
+        "answer": "The chatbot compares the user's question with stored FAQ questions and returns the most relevant answer."
+    },
+    {
+        "question": "What is artificial intelligence?",
+        "answer": "Artificial intelligence is technology that enables computers to perform tasks that normally require human intelligence."
+    },
+    {
+        "question": "What is machine learning?",
+        "answer": "Machine learning is a branch of AI that allows computers to learn patterns from data and make predictions."
+    },
+    {
+        "question": "What is natural language processing?",
+        "answer": "Natural Language Processing, or NLP, helps computers understand and process human language."
+    },
+    {
+        "question": "What is NLP used for?",
+        "answer": "NLP is used for chatbots, translation, sentiment analysis, text classification, speech recognition, and other language applications."
+    },
+    {
+        "question": "What is a chatbot?",
+        "answer": "A chatbot is a software application that communicates with users through text or voice."
+    },
+    {
+        "question": "What is conversational AI?",
+        "answer": "Conversational AI enables computers to communicate with people using natural language."
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a high-level programming language widely used for web development, data science, artificial intelligence, and machine learning."
+    },
+    {
+        "question": "Why is Python popular?",
+        "answer": "Python is popular because it has simple syntax, many libraries, and applications in web development, AI, data science, and automation."
+    },
+    {
+        "question": "What is Flask?",
+        "answer": "Flask is a lightweight Python web framework used to build web applications and APIs."
+    },
+    {
+        "question": "Why did you use Flask?",
+        "answer": "Flask is used to create the backend server and connect the chatbot interface with the machine learning functionality."
+    },
+    {
+        "question": "What is scikit-learn?",
+        "answer": "Scikit-learn is a Python machine learning library that provides tools for data processing, modeling, and similarity analysis."
+    },
+    {
+        "question": "Why is scikit-learn used?",
+        "answer": "Scikit-learn is used in this project to convert text into numerical features and calculate similarity between questions."
+    },
+    {
+        "question": "What is NLTK?",
+        "answer": "NLTK stands for Natural Language Toolkit. It is a Python library used for processing and analyzing human language."
+    },
+    {
+        "question": "Why is NLTK used?",
+        "answer": "NLTK provides tools and resources for natural language processing and text analysis."
+    },
+    {
+        "question": "What is TF-IDF?",
+        "answer": "TF-IDF stands for Term Frequency-Inverse Document Frequency. It represents text numerically based on the importance of words."
+    },
+    {
+        "question": "Why is TF-IDF used?",
+        "answer": "TF-IDF is used to convert FAQ questions into numerical vectors so that their similarity can be calculated."
+    },
+    {
+        "question": "What is cosine similarity?",
+        "answer": "Cosine similarity is a mathematical method used to measure how similar two text vectors are."
+    },
+    {
+        "question": "Why is cosine similarity used?",
+        "answer": "Cosine similarity is used to compare the user's question with stored FAQ questions and find the closest match."
+    },
+    {
+        "question": "How does the chatbot understand questions?",
+        "answer": "The chatbot converts questions into numerical vectors and compares the similarity between the user's question and stored questions."
+    },
+    {
+        "question": "How does the chatbot find the best answer?",
+        "answer": "It calculates similarity scores and selects the FAQ question with the highest relevant similarity score."
+    },
+    {
+        "question": "What is a dataset?",
+        "answer": "A dataset is a structured collection of information used for analysis, processing, or machine learning."
+    },
+    {
+        "question": "What is an FAQ dataset?",
+        "answer": "An FAQ dataset is a collection of frequently asked questions and their corresponding answers."
+    },
+    {
+        "question": "How are FAQs stored?",
+        "answer": "The FAQs in this project are stored as question-and-answer pairs inside a JSON file."
+    },
+    {
+        "question": "What is JSON?",
+        "answer": "JSON stands for JavaScript Object Notation. It is a lightweight format used for storing and exchanging structured data."
+    },
+    {
+        "question": "Why is JSON used?",
+        "answer": "JSON is used because it provides a simple and readable way to store FAQ questions and answers."
+    },
+    {
+        "question": "What is HTML?",
+        "answer": "HTML stands for HyperText Markup Language. It is used to structure content on web pages."
+    },
+    {
+        "question": "What is CSS?",
+        "answer": "CSS stands for Cascading Style Sheets. It is used to style and design web pages."
+    },
+    {
+        "question": "What is JavaScript?",
+        "answer": "JavaScript is a programming language used to make web pages interactive and dynamic."
+    },
+    {
+        "question": "What is frontend development?",
+        "answer": "Frontend development focuses on the part of a web application that users see and interact with."
+    },
+    {
+        "question": "What is backend development?",
+        "answer": "Backend development focuses on server-side logic, APIs, data processing, and application functionality."
+    },
+    {
+        "question": "What is an API?",
+        "answer": "An API, or Application Programming Interface, allows different software components to communicate with each other."
+    },
+    {
+        "question": "What is a REST API?",
+        "answer": "A REST API is a web API that uses HTTP methods such as GET and POST for communication between applications."
+    },
+    {
+        "question": "What is a web application?",
+        "answer": "A web application is software that runs through a web browser and allows users to interact with application features."
+    },
+    {
+        "question": "What is a server?",
+        "answer": "A server is a computer or software application that processes requests and provides data or services to clients."
+    },
+    {
+        "question": "What is localhost?",
+        "answer": "Localhost refers to the computer on which an application is currently running."
+    },
+    {
+        "question": "What port does this application use?",
+        "answer": "The Flask application runs locally on port 5000."
+    },
+    {
+        "question": "What is a browser?",
+        "answer": "A browser is software used to access and interact with websites and web applications."
+    },
+    {
+        "question": "What is Git?",
+        "answer": "Git is a distributed version control system used to track changes in source code."
+    },
+    {
+        "question": "What is GitHub?",
+        "answer": "GitHub is a platform used to host Git repositories and collaborate on software projects."
+    },
+    {
+        "question": "What is MongoDB?",
+        "answer": "MongoDB is a NoSQL database that stores data in flexible document-based structures."
+    },
+    {
+        "question": "What is a database?",
+        "answer": "A database is an organized collection of data that can be stored, managed, and retrieved efficiently."
+    },
+    {
+        "question": "Can new FAQs be added?",
+        "answer": "Yes. New question-and-answer pairs can be added to the faqs.json file."
+    },
+    {
+        "question": "Can this chatbot be customized?",
+        "answer": "Yes. The chatbot can be customized by changing the FAQ dataset, user interface, matching method, and backend functionality."
+    },
+    {
+        "question": "What is the purpose of this project?",
+        "answer": "The purpose of this project is to build an AI-powered FAQ chatbot that automatically provides answers to frequently asked questions."
+    },
+    {
+        "question": "What technologies are used in this chatbot?",
+        "answer": "This chatbot uses Python, Flask, scikit-learn, NLTK, HTML, CSS, JavaScript, and JSON."
+    },
+    {
+        "question": "What are the main features of this chatbot?",
+        "answer": "The main features include FAQ matching, natural language processing, similarity-based answer selection, a web interface, and automatic responses."
+    },
+    {
+        "question": "What are the advantages of an FAQ chatbot?",
+        "answer": "An FAQ chatbot can provide quick responses, reduce repetitive support work, and make frequently requested information easier to access."
+    },
+    {
+        "question": "What are the limitations of an FAQ chatbot?",
+        "answer": "An FAQ chatbot may not answer questions that are outside its dataset or are too different from stored information."
+    },
+    {
+        "question": "Can the chatbot work without an internet connection?",
+        "answer": "Yes. After the required Python packages are installed, this basic chatbot can run locally without an internet connection."
+    },
+    {
+        "question": "Can the chatbot understand different ways of asking the same question?",
+        "answer": "Yes. The similarity-based matching method can recognize some differently worded questions containing related terms."
+    },
+    {
+        "question": "How is text similarity calculated?",
+        "answer": "Text similarity is calculated by converting text into TF-IDF vectors and measuring their cosine similarity."
+    },
+    {
+        "question": "What happens when no relevant FAQ is found?",
+        "answer": "When the similarity score is below the selected threshold, the chatbot asks the user to try a different question."
+    },
+    {
+        "question": "How can the chatbot be improved?",
+        "answer": "The chatbot can be improved with larger datasets, better NLP models, multilingual support, voice interaction, conversation history, and advanced AI models."
+    },
+    {
+        "question": "What problem does this project solve?",
+        "answer": "This project provides an automated way to answer frequently asked questions quickly without requiring a person to answer every common query."
+    },
+    {
+        "question": "Who can use this chatbot?",
+        "answer": "Students, organizations, businesses, support teams, websites, and other users can adapt this chatbot for FAQ-based assistance."
+    },
+    {
+        "question": "What type of questions can I ask?",
+        "answer": "You can ask questions related to the topics and information included in the FAQ dataset."
+    },
+    {
+        "question": "How does the chatbot provide answers?",
+        "answer": "It compares the user's question with the stored questions and returns the answer associated with the most relevant match."
+    },
+    {
+        "question": "What happens when the chatbot does not know the answer?",
+        "answer": "If no FAQ has a sufficient similarity score, the chatbot returns a message asking the user to try another question."
+    },
+    {
+        "question": "How does the user interact with the chatbot?",
+        "answer": "The user types a question into the chat input and clicks Send or presses Enter to receive an answer."
+    },
+    {
+        "question": "What happens when the Send button is clicked?",
+        "answer": "JavaScript sends the user's question to the Flask backend using a POST request, and the returned answer is displayed in the chat."
+    },
+    {
+        "question": "How does the frontend communicate with the backend?",
+        "answer": "The frontend uses JavaScript and the fetch API to send the user's question to the Flask backend."
+    },
+    {
+        "question": "What API endpoint is used by the chatbot?",
+        "answer": "The chatbot uses the /ask endpoint to send questions to the Flask backend."
+    },
+    {
+        "question": "What HTTP method is used for asking a question?",
+        "answer": "The chatbot uses the POST HTTP method to send the user's question to the /ask endpoint."
+    },
+    {
+        "question": "What is the role of app.py?",
+        "answer": "The app.py file contains the Flask backend, loads the FAQ dataset, processes questions, calculates similarity, and returns answers."
+    },
+    {
+        "question": "What is the role of faqs.json?",
+        "answer": "The faqs.json file stores the questions and answers used by the chatbot."
+    },
+    {
+        "question": "What is the role of index.html?",
+        "answer": "The index.html file defines the structure of the chatbot web page and its user interface."
+    },
+    {
+        "question": "What is the role of style.css?",
+        "answer": "The style.css file controls the visual design, layout, colors, spacing, and responsive behavior of the chatbot."
+    },
+    {
+        "question": "What is the role of script.js?",
+        "answer": "The script.js file handles user interaction, sends questions to the backend, and displays chatbot responses."
+    },
+    {
+        "question": "Why are templates and static folders used?",
+        "answer": "The templates folder contains HTML files, while the static folder contains CSS and JavaScript files used by the Flask application."
+    },
+    {
+        "question": "What is the project folder structure?",
+        "answer": "The project contains app.py, faqs.json, requirements.txt, a templates folder with index.html, and a static folder containing style.css and script.js."
+    },
+    {
+        "question": "What is a similarity threshold?",
+        "answer": "A similarity threshold is a minimum score used to decide whether a stored FAQ is relevant enough to answer the user's question."
+    },
+    {
+        "question": "Why is a similarity threshold needed?",
+        "answer": "It prevents the chatbot from returning an unrelated answer when the user's question does not sufficiently match the FAQ dataset."
+    },
+    {
+        "question": "What happens if two questions have similar scores?",
+        "answer": "The chatbot selects the question with the highest similarity score among the available FAQ questions."
+    },
+    {
+        "question": "Can this chatbot support multiple languages?",
+        "answer": "Yes. Multilingual support can be added by expanding the dataset and using suitable multilingual NLP techniques or models."
+    },
+    {
+        "question": "Can voice input be added?",
+        "answer": "Yes. Voice input can be added using browser speech recognition or a suitable speech processing service."
+    },
+    {
+        "question": "Can text to speech be added?",
+        "answer": "Yes. Text-to-speech functionality can be added so that the chatbot can read answers aloud."
+    },
+    {
+        "question": "Can this chatbot use a database?",
+        "answer": "Yes. The FAQ data can be migrated from JSON to databases such as MongoDB or SQLite."
+    },
+    {
+        "question": "Can this chatbot be deployed online?",
+        "answer": "Yes. The Flask application can be deployed to a suitable cloud hosting platform after production configuration."
+    },
+    {
+        "question": "Can the machine learning model be improved?",
+        "answer": "Yes. The matching system can be improved with better preprocessing, larger datasets, word embeddings, transformer models, or other NLP techniques."
+    },
+    {
+        "question": "Can conversation history be added?",
+        "answer": "Yes. Conversation history can be added by storing previous questions and answers in a database or browser storage."
+    },
+    {
+        "question": "Can an admin add FAQs?",
+        "answer": "Yes. An admin dashboard can be developed to allow authorized users to add, edit, or delete FAQs."
+    },
+    {
+        "question": "How can the chatbot be made more intelligent?",
+        "answer": "It can be made more intelligent by using advanced NLP models, semantic embeddings, larger datasets, context awareness, and better intent detection."
+    },
+    {
+        "question": "What is the main goal of the project?",
+        "answer": "The main goal is to create a simple and useful AI-based system that can automatically answer frequently asked questions."
+    },
+    {
+        "question": "Why did you choose this project?",
+        "answer": "The project was chosen to demonstrate how NLP and machine learning can be combined with a web application to create an interactive FAQ system."
+    },
+    {
+        "question": "What did you learn from this project?",
+        "answer": "This project provides practical experience with Python, Flask, NLP, TF-IDF, cosine similarity, JSON data, frontend development, and API communication."
+    },
+    {
+        "question": "What are the future enhancements?",
+        "answer": "Future enhancements include multilingual support, voice interaction, database integration, user authentication, analytics, advanced NLP models, and online deployment."
+    },
+    {
+        "question": "Is this chatbot rule based?",
+        "answer": "It is not purely rule based. It uses TF-IDF and cosine similarity to identify the most relevant FAQ question."
+    },
+    {
+        "question": "Does the chatbot use machine learning?",
+        "answer": "Yes. The project uses scikit-learn's TF-IDF vectorization and cosine similarity for text matching."
+    },
+    {
+        "question": "Why is machine learning useful for this chatbot?",
+        "answer": "Machine learning techniques allow the chatbot to compare questions based on their text features instead of relying only on exact keyword matching."
+    },
+    {
+        "question": "Can I ask the same question in different words?",
+        "answer": "Yes. The similarity-based approach can handle some variations in wording when important terms overlap."
+    },
+    {
+        "question": "What is the biggest limitation of this chatbot?",
+        "answer": "The main limitation is that the chatbot can only provide reliable answers for information represented in its FAQ dataset."
+    },
+    {
+        "question": "How can more accurate answers be achieved?",
+        "answer": "Accuracy can be improved by expanding the FAQ dataset, improving text preprocessing, tuning similarity thresholds, and using semantic NLP models."
+    },
+    {
+        "question": "What makes this chatbot different from a simple search system?",
+        "answer": "Instead of requiring an exact search phrase, the chatbot uses text similarity to identify a relevant FAQ and return its associated answer."
+    },
+    {
+        "question": "Is this project suitable for beginners?",
+        "answer": "Yes. The project demonstrates fundamental concepts of web development, Python, NLP, and machine learning in a manageable application."
+    },
+    {
+        "question": "What are the requirements to run this project?",
+        "answer": "The project requires Python and the packages listed in requirements.txt, including Flask, scikit-learn, and NLTK."
+    },
+    {
+        "question": "How do I run the chatbot?",
+        "answer": "Open the project folder in a terminal, install the requirements, run python app.py, and open the local Flask URL in a web browser."
+    },
+    {
+        "question": "What is the URL of the local chatbot?",
+        "answer": "The local chatbot can be accessed at http://127.0.0.1:5000/ while the Flask development server is running."
+    },
+    {
+        "question": "Can the FAQ dataset be expanded?",
+        "answer": "Yes. More question-and-answer pairs can be added to faqs.json to increase the chatbot's coverage."
+    },
+    {
+        "question": "How can the FAQ dataset be maintained?",
+        "answer": "The dataset can be maintained by regularly adding useful questions, correcting answers, removing outdated information, and organizing FAQs clearly."
+    },
+    {
+        "question": "Can this project be converted into a customer support chatbot?",
+        "answer": "Yes. The FAQ dataset and interface can be customized for customer support, product information, education, or organizational assistance."
+    },
+    {
+        "question": "Can this chatbot be used for a college website?",
+        "answer": "Yes. It can be customized with college-related FAQs such as admissions, departments, courses, fees, examinations, and campus information."
+    },
+    {
+        "question": "Can this chatbot be used for a product?",
+        "answer": "Yes. Product-specific questions and answers can be added to the FAQ dataset to create a product support chatbot."
+    },
+    {
+        "question": "What is the advantage of using a web interface?",
+        "answer": "A web interface makes the chatbot easy to access and provides users with an interactive way to ask questions and receive answers."
+    },
+    {
+        "question": "What security improvements can be added?",
+        "answer": "Authentication, input validation, rate limiting, secure deployment, logging, and proper configuration can be added for a production system."
+    }
+]
